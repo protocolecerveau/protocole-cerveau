@@ -1,6 +1,5 @@
 <p align="center"><a href="https://protocolecerveau.com/?src=github"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/protocolecerveau/protocole-cerveau/main/images/ouverture-cerveau-sombre-tel.webp">
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/protocolecerveau/protocole-cerveau/main/images/ouverture-cerveau-clair-tel.webp">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/protocolecerveau/protocole-cerveau/main/images/ouverture-cerveau-sombre-tel.webp">
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/protocolecerveau/protocole-cerveau/main/images/ouverture-cerveau-sombre.webp">
     <img src="https://raw.githubusercontent.com/protocolecerveau/protocole-cerveau/main/images/ouverture-cerveau-clair.webp" width="100%" alt="Protocole Cerveau. Ton IA connaît ton business. Elle garde un cerveau sur ton ordinateur, et elle le relit avant chaque réponse.">
   </picture></a></p>
